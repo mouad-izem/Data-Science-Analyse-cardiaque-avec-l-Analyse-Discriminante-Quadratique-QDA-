@@ -1,0 +1,19 @@
+Analyse cardiaque - QDA
+
+        Précision globale  Sensibilité (rappel malades)  Spécificité  Précision positive    AUC
+Modèle                                                                                         
+QDA                 0.822                         0.822        0.822               0.822  0.892
+LDA                 0.783                         0.767        0.800               0.793  0.882
+
+AUC validation croisée:
+QDA: 0.895 (+/- 0.016)
+LDA: 0.882 (+/- 0.020)
+
+              precision    recall  f1-score   support
+
+        sain       0.82      0.82      0.82        90
+      malade       0.82      0.82      0.82        90
+
+    accuracy                           0.82       180
+   macro avg       0.82      0.82      0.82       180
+weighted avg       0.82      0.82      0.82       180
